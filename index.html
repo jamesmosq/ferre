@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ferretería Industrial - Tu socio en herramientas y materiales de construcción">
+    <meta name="keywords" content="ferretería, herramientas, construcción, pinturas, electricidad, materiales">
+    <meta name="author" content="Ferretería Industrial">
+    <title>Ferretería Industrial </title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <button class="volver-arriba" id="volverArriba" aria-label="Volver arriba">
+        <span class="icono-arriba">↑</span>
+    </button>
+
+    <!-- ENCABEZADO CON NAVEGACIÓN -->
+    <header class="encabezado" id="encabezado">
+        <div class="contenedor">
+            <nav class="navegacion">
+                <div class="logo">
+                    <h1 class="marca">Ferretería Industrial</h1>
+                </div>
+
+                <!-- Botón hamburguesa para móviles -->
+                <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">
+                    <span class="linea-menu"></span>
+                    <span class="linea-menu"></span>
+                    <span class="linea-menu"></span>
+                </button>
+
+                <ul class="menu-principal" id="menuPrincipal">
+                    <li class="item-menu">
+                        <a href="#inicio" class="enlace-menu activo">Inicio</a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="#nosotros" class="enlace-menu">Nosotros</a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="#productos" class="enlace-menu">Productos</a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="#galeria" class="enlace-menu">Galería</a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="#testimonios" class="enlace-menu">Testimonios</a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="#contacto" class="enlace-menu">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO / BANNER -->
+    <section id="inicio" class="banner-principal">
+        <div class="banner-overlay"></div>
+        <div class="banner-contenido">
+            <h2 class="titulo-banner titulo-animado">Soluciones Profesionales en Ferretería</h2>
+            <p class="subtitulo-banner subtitulo-animado">Más de 30 años equipando profesionales y hogares</p>
+            <a href="#productos" class="boton boton-primario boton-grande boton-animado">Ver Productos</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN NOSOTROS -->
+    <section id="nosotros" class="seccion-nosotros">
+        <div class="contenedor">
+            <div class="encabezado-seccion">
+                <h2 class="titulo-seccion">Sobre Nosotros</h2>
+                <div class="divisor-seccion"></div>
+            </div>
+
+            <div class="contenido-nosotros">
+                <div class="imagen-nosotros">
+                    <img src="imagenes/empresa/tienda.jpg" alt="Nuestra Ferretería" class="imagen-empresa">
+                </div>
+
+                <div class="texto-nosotros">
+                    <h3 class="subtitulo-nosotros">Experiencia y Calidad Garantizada</h3>
+                    <p class="descripcion-nosotros">
+                        Somos una ferretería industrial con más de 30 años de experiencia en el mercado,
+                        especializados en la distribución de herramientas, materiales de construcción,
+                        pinturas y productos eléctricos de las mejores marcas.
+                    </p>
+                    <p class="descripcion-nosotros">
+                        Nuestro compromiso es ofrecer productos de la más alta calidad al mejor precio,
+                        con un servicio personalizado y asesoría técnica especializada para cada proyecto,
+                        ya sea profesional o para el hogar.
+                    </p>
+                </div>
+            </div>
+
+            <!-- VISIÓN Y MISIÓN -->
+            <div class="vision-mision">
+                <div class="tarjeta tarjeta-vision">
+                    <div class="icono-tarjeta">👁️</div>
+                    <h3 class="titulo-tarjeta">Nuestra Visión</h3>
+                    <p class="texto-tarjeta">
+                        Ser la ferretería líder en la región, reconocida por la calidad de nuestros
+                        productos, la excelencia en el servicio y el compromiso con la satisfacción
+                        del cliente, expandiendo nuestra presencia a nuevos mercados.
+                    </p>
+                </div>
+
+                <div class="tarjeta tarjeta-mision">
+                    <div class="icono-tarjeta">🎯</div>
+                    <h3 class="titulo-tarjeta">Nuestra Misión</h3>
+                    <p class="texto-tarjeta">
+                        Proveer herramientas, materiales y soluciones de construcción de la más alta
+                        calidad, con asesoría especializada y precios competitivos, para contribuir
+                        al éxito de los proyectos de nuestros clientes profesionales y particulares.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS Y SERVICIOS -->
+    <section id="productos" class="seccion-productos">
+        <div class="contenedor">
+            <div class="encabezado-seccion encabezado-claro">
+                <h2 class="titulo-seccion">Nuestros Productos</h2>
+                <div class="divisor-seccion"></div>
+                <p class="subtitulo-seccion">Calidad profesional para cada necesidad</p>
+            </div>
+
+            <div class="grid-productos">
+                <!-- Producto 1 -->
+                <div class="tarjeta-producto">
+                    <div class="imagen-producto-wrapper">
+                        <img src="imagenes/productos/herramientas.jpg" alt="Herramientas Profesionales" class="imagen-producto">
+                    </div>
+                    <div class="contenido-producto">
+                        <div class="icono-producto">🔧</div>
+                        <h3 class="titulo-producto">Herramientas Profesionales</h3>
+                        <p class="descripcion-producto">
+                            Herramientas manuales y eléctricas de las mejores marcas para
+                            profesionales y aficionados.
+                        </p>
+                        <ul class="lista-caracteristicas">
+                            <li class="caracteristica-item">Marcas reconocidas</li>
+                            <li class="caracteristica-item">Garantía extendida</li>
+                            <li class="caracteristica-item">Variedad completa</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="tarjeta-producto tarjeta-destacada">
+                    <div class="etiqueta-producto">Popular</div>
+                    <div class="imagen-producto-wrapper">
+                        <img src="imagenes/productos/materiales.jpg" alt="Materiales de Construcción" class="imagen-producto">
+                    </div>
+                    <div class="contenido-producto">
+                        <div class="icono-producto">🏗️</div>
+                        <h3 class="titulo-producto">Materiales de Construcción</h3>
+                        <p class="descripcion-producto">
+                            Cemento, arena, grava, ladrillos y todo lo necesario para
+                            tus proyectos de construcción.
+                        </p>
+                        <ul class="lista-caracteristicas">
+                            <li class="caracteristica-item">Materiales certificados</li>
+                            <li class="caracteristica-item">Entrega a domicilio</li>
+                            <li class="caracteristica-item">Precios mayoristas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="tarjeta-producto">
+                    <div class="imagen-producto-wrapper">
+                        <img src="imagenes/productos/pinturas.jpg" alt="Pinturas y Revestimientos" class="imagen-producto">
+                    </div>
+                    <div class="contenido-producto">
+                        <div class="icono-producto">🎨</div>
+                        <h3 class="titulo-producto">Pinturas y Revestimientos</h3>
+                        <p class="descripcion-producto">
+                            Pinturas de interior y exterior, esmaltes, barnices y
+                            todo tipo de revestimientos.
+                        </p>
+                        <ul class="lista-caracteristicas">
+                            <li class="caracteristica-item">Colores personalizados</li>
+                            <li class="caracteristica-item">Asesoría técnica</li>
+                            <li class="caracteristica-item">Calidad premium</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="tarjeta-producto">
+                    <div class="imagen-producto-wrapper">
+                        <img src="imagenes/productos/electricidad.jpg" alt="Material Eléctrico" class="imagen-producto">
+                    </div>
+                    <div class="contenido-producto">
+                        <div class="icono-producto">⚡</div>
+                        <h3 class="titulo-producto">Material Eléctrico</h3>
+                        <p class="descripcion-producto">
+                            Cables, interruptores, tomas, iluminación y todo tipo de
+                            material eléctrico certificado.
+                        </p>
+                        <ul class="lista-caracteristicas">
+                            <li class="caracteristica-item">Productos certificados</li>
+                            <li class="caracteristica-item">Asesoría especializada</li>
+                            <li class="caracteristica-item">Stock permanente</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN GALERÍA -->
+    <section id="galeria" class="seccion-galeria">
+        <div class="contenedor">
+            <div class="encabezado-seccion">
+                <h2 class="titulo-seccion">Galería de Productos</h2>
+                <div class="divisor-seccion"></div>
+                <p class="subtitulo-seccion">Conoce nuestras instalaciones y productos</p>
+            </div>
+
+            <div class="grid-galeria">
+                <div class="item-galeria" data-galeria="1">
+                    <img src="imagenes/galeria/1.jpg" alt="Producto 1" class="imagen-galeria">
+                    <div class="overlay-galeria">
+                        <span class="icono-galeria">🔍</span>
+                    </div>
+                </div>
+                <div class="item-galeria" data-galeria="2">
+                    <img src="imagenes/galeria/2.jpg" alt="Producto 2" class="imagen-galeria">
+                    <div class="overlay-galeria">
+                        <span class="icono-galeria">🔍</span>
+                    </div>
+                </div>
+                <div class="item-galeria" data-galeria="3">
+                    <img src="imagenes/galeria/3.jpg" alt="Producto 3" class="imagen-galeria">
+                    <div class="overlay-galeria">
+                        <span class="icono-galeria">🔍</span>
+                    </div>
+                </div>
+                <div class="item-galeria" data-galeria="4">
+                    <img src="imagenes/galeria/4.jpg" alt="Producto 4" class="imagen-galeria">
+                    <div class="overlay-galeria">
+                        <span class="icono-galeria">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL GALERÍA -->
+    <div class="modal-galeria" id="modalGaleria">
+        <button class="boton-cerrar-modal" id="cerrarModal" aria-label="Cerrar">×</button>
+        <img src="" alt="Imagen ampliada" class="imagen-modal" id="imagenModal">
+    </div>
+
+    <!-- SECCIÓN TESTIMONIOS -->
+    <section id="testimonios" class="seccion-testimonios">
+        <div class="contenedor">
+            <div class="encabezado-seccion encabezado-claro">
+                <h2 class="titulo-seccion">Lo Que Dicen Nuestros Clientes</h2>
+                <div class="divisor-seccion"></div>
+            </div>
+
+            <div class="grid-testimonios">
+                <div class="testimonio">
+                    <div class="header-testimonio">
+                        <div class="avatar-testimonio">JR</div>
+                        <div class="info-testimonio">
+                            <h4 class="nombre-testimonio">Juan Rodríguez</h4>
+                            <div class="estrellas-testimonio">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="texto-testimonio">
+                        "Excelente ferretería, tienen todo lo que necesito para mis proyectos
+                        de construcción. El personal es muy atento y conocedor."
+                    </p>
+                </div>
+
+                <div class="testimonio">
+                    <div class="header-testimonio">
+                        <div class="avatar-testimonio">MC</div>
+                        <div class="info-testimonio">
+                            <h4 class="nombre-testimonio">María Carmona</h4>
+                            <div class="estrellas-testimonio">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="texto-testimonio">
+                        "Siempre encuentro herramientas de calidad a buenos precios.
+                        La atención es personalizada y te asesoran muy bien."
+                    </p>
+                </div>
+
+                <div class="testimonio">
+                    <div class="header-testimonio">
+                        <div class="avatar-testimonio">PG</div>
+                        <div class="info-testimonio">
+                            <h4 class="nombre-testimonio">Pedro Gómez</h4>
+                            <div class="estrellas-testimonio">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="texto-testimonio">
+                        "Llevo años comprando aquí para mi empresa de construcción.
+                        Nunca me han fallado, productos de primera y entrega rápida."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN VALORES -->
+    <section class="seccion-valores">
+        <div class="contenedor">
+            <div class="encabezado-seccion">
+                <h2 class="titulo-seccion">Nuestros Valores</h2>
+                <div class="divisor-seccion"></div>
+            </div>
+
+            <div class="grid-valores">
+                <div class="item-valor">
+                    <div class="icono-valor">✨</div>
+                    <h4 class="titulo-valor">Calidad</h4>
+                    <p class="texto-valor">Solo productos de las mejores marcas del mercado</p>
+                </div>
+
+                <div class="item-valor">
+                    <div class="icono-valor">🤝</div>
+                    <h4 class="titulo-valor">Confianza</h4>
+                    <p class="texto-valor">Más de 30 años respaldando a nuestros clientes</p>
+                </div>
+
+                <div class="item-valor">
+                    <div class="icono-valor">💡</div>
+                    <h4 class="titulo-valor">Asesoría</h4>
+                    <p class="texto-valor">Personal experto para guiar tus proyectos</p>
+                </div>
+
+                <div class="item-valor">
+                    <div class="icono-valor">📦</div>
+                    <h4 class="titulo-valor">Variedad</h4>
+                    <p class="texto-valor">Amplio catálogo para todas tus necesidades</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="seccion-contacto">
+        <div class="contenedor">
+            <div class="encabezado-seccion encabezado-claro">
+                <h2 class="titulo-seccion">Visítanos</h2>
+                <div class="divisor-seccion"></div>
+            </div>
+
+            <div class="contenido-contacto">
+                <div class="info-contacto">
+                    <div class="item-contacto">
+                        <div class="icono-contacto">📍</div>
+                        <div class="texto-contacto">
+                            <h4 class="titulo-contacto">Dirección</h4>
+                            <p class="detalle-contacto">Av. Industrial #456, Zona Industrial</p>
+                        </div>
+                    </div>
+
+                    <div class="item-contacto">
+                        <div class="icono-contacto">📞</div>
+                        <div class="texto-contacto">
+                            <h4 class="titulo-contacto">Teléfono</h4>
+                            <p class="detalle-contacto">+57 987 654 3210</p>
+                        </div>
+                    </div>
+
+                    <div class="item-contacto">
+                        <div class="icono-contacto">🕐</div>
+                        <div class="texto-contacto">
+                            <h4 class="titulo-contacto">Horario</h4>
+                            <p class="detalle-contacto">Lun - Vie: 7:00 AM - 6:00 PM</p>
+                            <p class="detalle-contacto">Sáb: 8:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="item-contacto">
+                        <div class="icono-contacto">✉️</div>
+                        <div class="texto-contacto">
+                            <h4 class="titulo-contacto">Email</h4>
+                            <p class="detalle-contacto">ventas@ferreteriaindistrial.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formulario-contacto">
+                    <h3 class="titulo-formulario">Envíanos un mensaje</h3>
+                    <form class="formulario" id="formularioContacto">
+                        <div class="grupo-formulario">
+                            <label for="nombre" class="etiqueta-formulario">Nombre</label>
+                            <input type="text" id="nombre" class="campo-formulario" placeholder="Tu nombre" required>
+                            <span class="error-formulario" id="errorNombre"></span>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="email" class="etiqueta-formulario">Email</label>
+                            <input type="email" id="email" class="campo-formulario" placeholder="tu@email.com" required>
+                            <span class="error-formulario" id="errorEmail"></span>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="mensaje" class="etiqueta-formulario">Mensaje</label>
+                            <textarea id="mensaje" class="textarea-formulario" rows="5" placeholder="Tu mensaje..." required></textarea>
+                            <span class="error-formulario" id="errorMensaje"></span>
+                        </div>
+
+                        <button type="submit" class="boton boton-primario boton-completo">Enviar Mensaje</button>
+                    </form>
+                    <div class="mensaje-exito" id="mensajeExito">¡Mensaje enviado con éxito!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <div class="contenido-footer">
+                <div class="seccion-footer">
+                    <h4 class="titulo-footer">Ferretería Industrial</h4>
+                    <p class="texto-footer">
+                        Tu socio confiable en herramientas y materiales de construcción
+                        desde 1990. Calidad y servicio garantizado.
+                    </p>
+                </div>
+
+                <div class="seccion-footer">
+                    <h4 class="titulo-footer">Enlaces Rápidos</h4>
+                    <ul class="lista-footer">
+                        <li class="item-footer">
+                            <a href="#inicio" class="enlace-footer">Inicio</a>
+                        </li>
+                        <li class="item-footer">
+                            <a href="#nosotros" class="enlace-footer">Nosotros</a>
+                        </li>
+                        <li class="item-footer">
+                            <a href="#productos" class="enlace-footer">Productos</a>
+                        </li>
+                        <li class="item-footer">
+                            <a href="#galeria" class="enlace-footer">Galería</a>
+                        </li>
+                        <li class="item-footer">
+                            <a href="#contacto" class="enlace-footer">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="seccion-footer">
+                    <h4 class="titulo-footer">Síguenos</h4>
+                    <div class="redes-sociales">
+                        <a href="#" class="enlace-social">Facebook</a>
+                        <a href="#" class="enlace-social">Instagram</a>
+                        <a href="#" class="enlace-social">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-inferior">
+                <p class="copyright-footer">
+                    &copy; 2025 Ferretería Industrial. Todos los derechos reservados.
+                </p>
+                <p class="creditos-footer">
+                    Probando vercel e infinityfree
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
